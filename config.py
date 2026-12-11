@@ -1,0 +1,7 @@
+APP_TITLE = "DocuMind — RAG Chatbot"
+EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+DEFAULT_CHUNK_SIZE = 900
+DEFAULT_CHUNK_OVERLAP = 150
+DEFAULT_TOP_K = 4
+MAX_UPLOAD_MB = 20
+GROQ_DEFAULT_MODEL = "llama-3.3-70b-versatile"
